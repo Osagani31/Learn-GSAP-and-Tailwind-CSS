@@ -8,7 +8,7 @@ const Footer = () => {
          
           <div className="flex-1 text-center md:text-left">
             <p className="text-sm font-light">
-              ©Osaganu 2026. All rights reserved
+              ©Osagani 2026. All rights reserved
             </p>
           </div>
 

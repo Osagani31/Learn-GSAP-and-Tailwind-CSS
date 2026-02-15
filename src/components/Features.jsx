@@ -129,11 +129,10 @@ const Features = () => (
       </BentoTilt>
 
       
-      <div
-        className="grid h-[135vh] w-full grid-cols-2 gap-7"
-        style={{ gridTemplateRows: "minmax(52vh, 2fr) minmax(52vh, 2fr) 1fr" }}
-      >
-        <BentoTilt className="bento-tilt_1 row-span-1 md:col-span-1 md:row-span-2">
+      <div className="relative left-1/2 right-1/2 -ml-[50vw] -mr-[50vw] w-screen">
+        <div className="px-3 md:px-10">
+          <div className="grid w-full grid-cols-1 gap-7 md:grid-cols-2 md:grid-rows-[minmax(22rem,_1fr)_minmax(22rem,_1fr)_minmax(16rem,_0.8fr)]">
+        <BentoTilt className="bento-tilt_1 row-span-1 md:col-start-1 md:row-start-1 md:row-end-3">
           <BentoCard
             src="videos/feature-2.mp4"
             title={
@@ -146,7 +145,7 @@ const Features = () => (
           />
         </BentoTilt>
 
-        <BentoTilt className="bento-tilt_1 row-span-1 ms-32 min-h-[52vh] md:col-span-1 md:ms-0">
+        <BentoTilt className="bento-tilt_1 row-span-1 min-h-[18rem] md:col-start-2 md:row-start-1 md:min-h-0">
           <BentoCard
             src="videos/feature-3.mp4"
             title={
@@ -159,7 +158,7 @@ const Features = () => (
           />
         </BentoTilt>
 
-        <BentoTilt className="bento-tilt_1 me-14 min-h-[52vh] md:col-span-1 md:me-0">
+        <BentoTilt className="bento-tilt_1 min-h-[18rem] md:col-start-2 md:row-start-2 md:min-h-0">
           <BentoCard
             src="videos/feature-4.mp4"
             title={
@@ -172,7 +171,7 @@ const Features = () => (
           />
         </BentoTilt>
 
-        <BentoTilt className="bento-tilt_2">
+        <BentoTilt className="bento-tilt_2 min-h-[14rem] md:col-start-1 md:row-start-3">
           <div className="flex size-full flex-col justify-between bg-violet-300 p-5">
             <h1 className="bento-title special-font max-w-64 text-black">
               M<b>o</b>re co<b>m</b>ing s<b>o</b>on.
@@ -182,7 +181,7 @@ const Features = () => (
           </div>
         </BentoTilt>
 
-        <BentoTilt className="bento-tilt_2">
+        <BentoTilt className="bento-tilt_2 min-h-[14rem] md:col-start-2 md:row-start-3">
           <video
             src="videos/feature-5.mp4"
             loop
@@ -191,6 +190,8 @@ const Features = () => (
             className="size-full object-cover object-center"
           />
         </BentoTilt>
+          </div>
+        </div>
       </div>
     </div>
   </section>
