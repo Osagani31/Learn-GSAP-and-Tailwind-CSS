@@ -29,7 +29,4 @@ The project demonstrates my **passion for frontend development** and my ability 
 - **Vite** – Fast development build tool  
 
 ---
-<<<<<<< HEAD
-=======
 
->>>>>>> 3acf23847e571bc979212854e40dd082a0765c26
