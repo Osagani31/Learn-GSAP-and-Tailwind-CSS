@@ -7,8 +7,8 @@ I followed a **YouTube tutorial** to understand the original concepts and implem
 
 The project demonstrates my **passion for frontend development** and my ability to **learn and implement complex animations from scratch**.
 
-**Original tutorial credits go to the author**. All improvements, additional effects, and styling were implemented by me.
+**Original tutorial credits go to the author**<br>
+All improvements, additional effects, and styling were implemented by me.Purely for education purpose only.
 
-  Purely for education purpose only.
 ---
 
