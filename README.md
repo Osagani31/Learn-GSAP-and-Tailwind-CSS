@@ -9,7 +9,6 @@ The project demonstrates my **passion for frontend development** and my ability 
 
 **Original tutorial credits go to the author**. All improvements, additional effects, and styling were implemented by me.
 
-l  
-
+  Purely for education purpose only.
 ---
 
